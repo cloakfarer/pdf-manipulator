@@ -1,0 +1,165 @@
+:root {
+  --color-black: #000000;
+  --color-yellow: #ffcb08;
+  --color-light-blue: #3561ad;
+  --color-blue: #0b4da2;
+  --color-dark-blue: #07224e;
+  --color-white: #ffffff;
+  --color-grey: #bcbdc0;
+  --color-red: #e21c25;
+
+  --color-peach: #fbbbad;
+  --color-coral: #ee8695;
+  --color-steel-blue: #4a7a96;
+  --color-blueberry: #333f58;
+  --color-shadow-indigo: #292831;
+
+  --spacing-sm: 4px;
+  --spacing-md: 8px;
+  --spacing-lg: 12px;
+
+  --line-height-sm: 16px;
+  --line-height-md: 18px;
+  --line-height-lg: 20px;
+  --line-height-xl: 22px;
+  --line-height-2xl: 24px;
+  --line-height-3xl: 26px;
+  --line-height-4xl: 28px;
+  --line-height-5xl: 32px;
+
+  --font-size-sm: 14px;
+  --font-size-md: 16px;
+  --font-size-lg: 18px;
+  --font-size-xl: 20px;
+  --font-size-2xl: 22px;
+  --font-size-3xl: 24px;
+  --font-size-4xl: 26px;
+  --font-size-5xl: 30px;
+
+  --text-primary: var(--color-coral);
+  --text-secondary: var(--color-blueberry);
+  --text-highlight: var(--color-peach);
+
+  --surface-primary: var(--color-shadow-indigo);
+  --surface-primary-hover: var(--color-coral);
+  --surface-secondary: var(--color-peach);
+  --surface-secondary-hover: var(--color-white);
+
+  --border-sm: 2px;
+  --border-primary: var(--color-shadow-indigo);
+  --border-radius-sm: 8px;
+}
+
+html,
+body {
+  padding: 0;
+  margin: 0;
+  font-family: Consolas, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto,
+    Oxygen, Ubuntu, Cantarell, Fira Sans, Droid Sans, Helvetica Neue, sans-serif;
+  line-height: var(--line-height-md);
+  font-size: var(--font-size-md);
+  color: var(--text-primary);
+  background-color: var(--surface-primary);
+  width: 100%;
+  min-height: 100%;
+}
+
+.body {
+  min-height: 100vh;
+  background-color: #1b192f;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+span {
+  margin: 0;
+}
+
+h1 {
+  font-size: var(--font-size-5xl);
+  line-height: var(--line-height-5xl);
+  color: var(--text-highlight);
+}
+
+h2 {
+  font-size: var(--font-size-4xl);
+  line-height: var(--line-height-4xl);
+  color: var(--text-highlight);
+}
+
+h3 {
+  font-size: var(--font-size-3xl);
+  line-height: var(--line-height-3xl);
+  color: var(--text-highlight);
+}
+
+h4 {
+  font-size: var(--font-size-2xl);
+  line-height: var(--line-height-2xl);
+  color: var(--text-highlight);
+}
+
+h5 {
+  font-size: var(--font-size-xl);
+  line-height: var(--line-height-xl);
+  color: var(--text-highlight);
+}
+
+h6 {
+  font-size: var(--font-size-lg);
+  line-height: var(--line-height-lg);
+  color: var(--text-highlight);
+}
+
+.column {
+  display: flex;
+  flex-direction: column;
+}
+
+.gap-sm {
+  gap: var(--spacing-sm);
+}
+
+.gap-md {
+  gap: var(--spacing-md);
+}
+
+.w-100 {
+  width: 100%;
+}
+
+.button {
+  font-family: Consolas, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto,
+    Oxygen, Ubuntu, Cantarell, Fira Sans, Droid Sans, Helvetica Neue, sans-serif;
+  line-height: var(--line-height-md);
+  font-size: var(--font-size-md);
+  padding: var(--spacing-md);
+  color: var(--text-highlight);
+  border-radius: var(--border-radius-sm);
+  background-color: var(--color-steel-blue);
+  border: var(--border-sm) solid var(--border-primary);
+  text-decoration: none;
+
+  &:hover {
+    background-color: var(--color-blueberry);
+  }
+}
+
+.button-secondary {
+  color: var(--text-secondary);
+  background-color: var(--surface-secondary);
+  &:hover {
+    background-color: var(--surface-secondary-hover);
+  }
+}
